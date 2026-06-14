@@ -1,0 +1,15 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1080
+PlayResY: 1920
+WrapStyle: 0
+ScaledBorderAndShadow: yes
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,Arial,68,&H00FFFFFF,&H0000FFFF,&H80000000,&H80000000,-1,0,0,0,100,100,0,0,1,4,2,2,40,40,120,1
+Style: Highlight,Arial,72,&H0000FFFF,&H00FF00FF,&H80000000,&H80000000,-1,0,0,0,100,100,0,0,1,4,3,2,40,40,120,1
+Style: Emphasis,Arial,78,&H0000FF00,&H00FFFF00,&H80000000,&H80000000,-1,0,0,0,100,100,0,0,1,5,3,2,40,40,120,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text

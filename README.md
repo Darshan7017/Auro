@@ -1,99 +1,283 @@
-# MoneyPrinter V2
+<div align="center">
 
-Sponsored by Post Bridge
+# AURO
 
-<a href="https://post-bridge.com?atp=MoneyPrinter">
-  <img src="docs/repo/PostBridgeBanner.png" alt="Post Bridge integration banner" width="720" />
-</a>
+### Premium YouTube Shorts Creator
 
+**Automate the creation of viral YouTube Shorts with AI-powered scripts, realistic voices, and cinematic video effects.**
 
-[![madewithlove](https://img.shields.io/badge/made_with-%E2%9D%A4-red?style=for-the-badge&labelColor=orange)](https://github.com/FujiwaraChoki/MoneyPrinterV2)
+Auro is a powerful Node.js tool that generates complete YouTube Shorts from just a topic. It uses AI to write engaging scripts, generates human-like voiceovers with Cartesia, fetches topic-relevant stock footage, adds colorful animated subtitles, and assembles everything into a professional video ready for upload.
 
-[![Buy Me A Coffee](https://img.shields.io/badge/Buy%20Me%20A%20Coffee-Donate-brightgreen?logo=buymeacoffee)](https://www.buymeacoffee.com/fujicodes)
-[![GitHub license](https://img.shields.io/github/license/FujiwaraChoki/MoneyPrinterV2?style=for-the-badge)](https://github.com/FujiwaraChoki/MoneyPrinterV2/blob/main/LICENSE)
-[![GitHub issues](https://img.shields.io/github/issues/FujiwaraChoki/MoneyPrinterV2?style=for-the-badge)](https://github.com/FujiwaraChoki/MoneyPrinterV2/issues)
-[![GitHub stars](https://img.shields.io/github/stars/FujiwaraChoki/MoneyPrinterV2?style=for-the-badge)](https://github.com/FujiwaraChoki/MoneyPrinterV2/stargazers)
-[![Discord](https://img.shields.io/discord/1134848537704804432?style=for-the-badge)](https://dsc.gg/fuji-community)
+[![License](https://img.shields.io/badge/license-MIT-green.svg?style=for-the-badge)](LICENSE)
+[![Node.js](https://img.shields.io/badge/Node.js-v18+-green.svg?style=for-the-badge)](https://nodejs.org)
+[![FFmpeg](https://img.shields.io/badge/FFmpeg-required-orange.svg?style=for-the-badge)](https://ffmpeg.org)
 
-An Application that automates the process of making money online.
-MPV2 (MoneyPrinter Version 2) is, as the name suggests, the second version of the MoneyPrinter project. It is a complete rewrite of the original project, with a focus on a wider range of features and a more modular architecture.
+---
 
-> **Note:** MPV2 needs Python 3.12 to function effectively.
-> Watch the YouTube video [here](https://youtu.be/wAZ_ZSuIqfk)
+[Features](#features) | [Installation](#installation) | [Configuration](#configuration) | [Usage](#usage) | [API Keys](#api-keys)
+
+</div>
+
+---
 
 ## Features
 
-- [x] Twitter Bot (with CRON Jobs => `scheduler`)
-- [x] YouTube Shorts Automator (with CRON Jobs => `scheduler`)
-- [x] Affiliate Marketing (Amazon + Twitter)
-- [x] Find local businesses & cold outreach
+| Feature | Description |
+|---------|-------------|
+| **Auto Trending** | Fetches current trending topics from Google |
+| **AI Scripts** | Generates viral, engaging scripts using LLMs |
+| **Premium Voice** | Cartesia TTS with excited, catchy voice |
+| **Cinematic Video** | Color grading, fade effects, HD quality |
+| **Colorful Subtitles** | ASS format with animated, highlighted text |
+| **Background Music** | Ambient music at 25% volume |
+| **Smart Thumbnails** | Auto-generated from video |
+| **YouTube Upload** | Direct upload with SEO-optimized titles |
 
-## Versions
-
-MoneyPrinter has different versions for multiple languages developed by the community for the community. Here are some known versions:
-
-- Chinese: [MoneyPrinterTurbo](https://github.com/harry0703/MoneyPrinterTurbo)
-
-If you would like to submit your own version/fork of MoneyPrinter, please open an issue describing the changes you made to the fork.
+---
 
 ## Installation
 
-> ⚠️ If you are planning to reach out to scraped businesses per E-Mail, please first install the [Go Programming Language](https://golang.org/).
+### Prerequisites
+
+- **Node.js** v18 or higher
+- **FFmpeg** installed on your system
 
 ```bash
-git clone https://github.com/FujiwaraChoki/MoneyPrinterV2.git
+# Check Node.js
+node --version
 
-cd MoneyPrinterV2
-# Copy Example Configuration and fill out values in config.json
-cp config.example.json config.json
-
-# Create a virtual environment
-python -m venv venv
-
-# Activate the virtual environment - Windows
-.\venv\Scripts\activate
-
-# Activate the virtual environment - Unix
-source venv/bin/activate
-
-# Install the requirements
-pip install -r requirements.txt
+# Check FFmpeg
+ffmpeg -version
 ```
+
+### Install FFmpeg (if not installed)
+
+```bash
+# Ubuntu/Debian
+sudo apt update && sudo apt install ffmpeg
+
+# macOS (Homebrew)
+brew install ffmpeg
+
+# Termux (Android)
+pkg install ffmpeg
+```
+
+### Setup Project
+
+```bash
+# Clone the repository
+git clone https://github.com/Darshan7017/auro.git
+
+# Navigate to project
+cd auro
+
+# Install dependencies
+npm install
+
+# Run the application
+npm start
+```
+
+---
+
+## Configuration
+
+On first run, the app will guide you through an interactive setup:
+
+```
++----------------------------------------------+
+|          AURO PRO v2.0.0                      |
+|     Premium YouTube Shorts Creator            |
++----------------------------------------------+
+```
+
+### Menu Options
+
+```
+Main Menu
+  +-- YouTube Shorts Automater (Premium)
+  |     +-- Auto Trending (fetch trending topics)
+  |     +-- Manual Input (enter your own topic)
+  +-- Instagram (Coming Soon)
+  +-- Settings
+  +-- Exit
+```
+
+---
+
+## API Keys
+
+### Required
+
+| Provider | Purpose | Get Key |
+|----------|---------|---------|
+| **LLM Provider** | Script generation | Choose one below |
+| **Cartesia** | Premium voice synthesis | [cartesia.ai](https://cartesia.ai) |
+
+### Optional (Enhanced Features)
+
+| Provider | Purpose | Get Key |
+|----------|---------|---------|
+| **Pexels** | Stock video footage | [pexels.com/api](https://www.pexels.com/api/) |
+
+### Supported LLM Providers
+
+| Provider | Free Tier | Get Key |
+|----------|-----------|---------|
+| **Groq** | Yes | [console.groq.com](https://console.groq.com) |
+| **OpenAI** | No | [platform.openai.com](https://platform.openai.com) |
+| **Gemini** | Yes | [aistudio.google.com](https://aistudio.google.com) |
+| **Claude** | No | [console.anthropic.com](https://console.anthropic.com) |
+
+---
 
 ## Usage
 
+### Start the Application
+
 ```bash
-# Run the application
-python src/main.py
+npm start
 ```
 
-## Documentation
+### Workflow
 
-All relevant documents can be found [here](docs/).
+```
+[1/7] Generating premium script...
+[2/7] Synthesizing excited voice...
+[3/7] Finding topic-relevant background...
+[4/7] Generating colorful subtitles...
+[5/7] Creating background music...
+[6/7] Assembling premium video...
+[7/7] Generating thumbnail...
+```
 
-## Scripts
+### Example Session
 
-For easier usage, there are some scripts in the `scripts` directory that can be used to directly access the core functionality of MPV2 without the need for user interaction.
+```
+? Choose topic source: Auto Trending (fetch trending topics)
+Fetching current trending topics...
+? Select a trending topic: Elon Musk first trillionaire
+Selected: Elon Musk first trillionaire
 
-All scripts need to be run from the root directory of the project, e.g. `bash scripts/upload_video.sh`.
+[1/7] Generating premium script...
+Script preview: Did you know Elon Musk just became the world's first...
 
-## Contributing
+Video created: /path/to/final_video.mp4
+? Upload to YouTube? Yes
+Video uploaded! ID: xxxxx
+URL: https://youtube.com/shorts/xxxxx
+```
 
-Please read [CONTRIBUTING.md](CONTRIBUTING.md) for details on our code of conduct, and the process for submitting pull requests to us. Check out [docs/Roadmap.md](docs/Roadmap.md) for a list of features that need to be implemented.
+---
 
-## Code of Conduct
+## Project Structure
 
-Please read [CODE_OF_CONDUCT.md](CODE_OF_CONDUCT.md) for details on our code of conduct, and the process for submitting pull requests to us.
+```
+auro/
++-- src/
+|   +-- index.js              # Main entry point
+|   +-- cli/
+|   |   +-- onboarding.js     # Interactive setup
+|   +-- config/
+|   |   +-- configManager.js  # Config handling
+|   +-- services/
+|   |   +-- cartesiaService.js    # Voice synthesis
+|   |   +-- llmRunner.js          # LLM integration
+|   |   +-- stockVideoService.js  # Pexels videos
+|   |   +-- trendingService.js    # Trending topics
+|   |   +-- videoService.js       # Video assembly
+|   |   +-- youtubeService.js     # YouTube upload
+|   +-- utils/
+|       +-- srtGenerator.js   # Subtitle generation
++-- assets/                   # Default backgrounds
++-- .mp/
+|   +-- config.json           # Your configuration
+|   +-- temp/                 # Temporary files
++-- package.json
++-- README.md
++-- LICENSE
+```
+
+---
+
+## Video Effects
+
+### Subtitles (ASS Format)
+
+- **3 Animated Styles**: Default (white), Highlight (yellow), Emphasis (green)
+- **Auto-highlighting**: Words like "amazing", "secret", "truth" get larger font
+- **Thick outline**: 4px with shadow for depth
+
+### Cinematic Effects
+
+- Color grading (brightness +5%, saturation +40%)
+- Vignette darkening
+- Sharpening filter
+- Fade in/out transitions
+- HD encoding (H.264, CRF 22)
+
+---
+
+## Troubleshooting
+
+### FFmpeg Errors
+
+```bash
+# If you get "command not found"
+which ffmpeg
+
+# If video fails to render, check audio file exists
+ls -la .mp/temp/
+```
+
+### API Key Errors
+
+```bash
+# Check your config
+cat .mp/config.json
+
+# Reset configuration
+rm .mp/config.json
+npm start
+```
+
+### Subtitle Sync Issues
+
+If subtitles are out of sync, the audio duration detection should handle this automatically. If issues persist:
+
+```bash
+# Check audio duration
+ffprobe -i .mp/temp/audio.mp3 -show_entries format=duration -v quiet -of csv="p=0"
+```
+
+---
 
 ## License
 
-MoneyPrinterV2 is licensed under `Affero General Public License v3.0`. See [LICENSE](LICENSE) for more information.
+This project is licensed under the **MIT License** - see the [LICENSE](LICENSE) file for details.
+
+---
 
 ## Acknowledgments
 
-- [KittenTTS](https://github.com/KittenML/KittenTTS)
-- [gpt4free](https://github.com/xtekky/gpt4free)
+- [Cartesia](https://cartesia.ai) - Premium voice synthesis
+- [Pexels](https://pexels.com) - Stock video footage
+- [Groq](https://groq.com) - Fast LLM inference
+- [FFmpeg](https://ffmpeg.org) - Video processing
+
+---
 
 ## Disclaimer
 
-This project is for educational purposes only. The author will not be responsible for any misuse of the information provided. All the information on this website is published in good faith and for general information purposes only. The author does not make any warranties about the completeness, reliability, and accuracy of this information. Any action you take upon the information you find on this website (FujiwaraChoki/MoneyPrinterV2) is strictly at your own risk. The author will not be liable for any losses and/or damages in connection with the use of our website.
+This project is for **educational purposes only**. Users are responsible for complying with YouTube's Terms of Service and all applicable laws. The authors are not responsible for any misuse of this software.
+
+---
+
+<div align="center">
+
+**Built by Darshan7017**
+
+[Report Bug](https://github.com/Darshan7017/auro/issues) | [Request Feature](https://github.com/Darshan7017/auro/issues)
+
+</div>
